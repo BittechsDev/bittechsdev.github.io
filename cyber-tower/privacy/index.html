@@ -21,46 +21,124 @@
 </head>
 <body>
 <main>
-  <h1>Cyber Tower: Neon Ascent Privacy Policy</h1>
-  <p class="effective"><strong>Effective date:</strong> August 14, 2026</p>
-  <p>Bit Techs publishes Cyber Tower: Neon Ascent, a mobile arcade game for a mixed audience that includes children, teens, and adults. This policy explains the information used by the game and its configured service providers.</p>
-
-  <h2>Age protection</h2>
-  <p>On first launch, Cyber Tower asks for a date of birth to apply appropriate privacy and advertising protections. The date is immediately converted on the device to a child, teen, or adult group and then discarded. Only the group and age-model version are stored.</p>
-  <p>Child and teen profiles receive restricted, non-personalized advertising. Child profiles are marked for child-directed treatment and receive G-rated ads. Teen profiles are marked as under the age of consent and receive ads capped at PG. Child and teen profiles do not initialize Sentry crash telemetry. Adult profiles may initialize Sentry when configured. This build does not include Google Play Games services.</p>
-
-  <h2>Information stored on the device</h2>
-  <p>Cyber Tower stores the age group and age-model version, coin balance, daily-reward day, Ranked and Casual best scores, gameplay settings, first-run hint status, cosmetics, rentals, and boosts. This information remains until the app's data is cleared or the app is uninstalled.</p>
-  <p>Cyber Tower does not store the entered date of birth, name, email address, precise location, contacts, photos, or messages in its own game data.</p>
-
-  <h2>Advertising</h2>
-  <p>Cyber Tower uses Google Mobile Ads when advertising is configured. Google may process device, app, ad-interaction, diagnostic, and network information to serve, limit, secure, and measure ads. The game configures age treatment before initializing advertising and uses Google's User Messaging Platform for adult consent where required.</p>
-  <p>Read the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads">Google advertising technologies information</a>.</p>
-
-  <h2>Adult-only online services</h2>
-  <p>For a known adult profile, Cyber Tower may use Sentry for limited crash diagnostics. This build does not include Google Play Games services. Sentry is configured without default personally identifiable information, screenshots, or performance tracing. The game does not add account information, dates of birth, advertising identifiers, or free-form user text to telemetry.</p>
-  <p>Read the <a href="https://sentry.io/privacy/">Sentry Privacy Policy</a>.</p>
-
-  <h2>Sharing and retention</h2>
-  <p>Application code does not sell personal information. Information may be processed by Google or Sentry for the service purposes described above. Their retention and deletion practices are governed by their policies and the publisher's service settings.</p>
-
-  <h2>Choices and deletion</h2>
-  <ul>
-    <li>Adult users can reopen advertising privacy options from the main menu when Google's consent platform requires that option.</li>
-    <li>Local Cyber Tower data can be deleted by clearing the app's storage or uninstalling the app.</li>
-    <li>Advertising controls are available through the user's Google account and device settings where supported.</li>
-    <li>Privacy requests can be sent to <a href="mailto:bittechs.dev@gmail.com">bittechs.dev@gmail.com</a>.</li>
-  </ul>
-
-  <h2>Security</h2>
-  <p>Cyber Tower limits stored data to the game state needed for operation, keeps private signing credentials outside the app repository, and restricts online SDK initialization by age group. No mobile application or network transmission can be guaranteed completely secure.</p>
-
-  <h2>Changes</h2>
-  <p>This policy may change when the game, service providers, or legal requirements change. The effective date will be updated, and material changes will be communicated through the store listing or an in-app notice when appropriate.</p>
-
-  <h2>Contact</h2>
-  <p>For privacy or support questions, email <a href="mailto:bittechs.dev@gmail.com">bittechs.dev@gmail.com</a> or visit <a href="../">Cyber Tower: Neon Ascent Support</a>.</p>
-  <footer>Developer: Bit Techs<br>Support: bittechs.dev@gmail.com<br>Last updated: August 14, 2026</footer>
+<h1 id="cyber-tower-neon-ascent-privacy-policy">Cyber Tower: Neon Ascent Privacy Policy</h1>
+<p><strong>Effective date:</strong> December 2, 2026</p>
+<p>Bit Techs publishes Cyber Tower: Neon Ascent, installed as Cyber Tower: Neon
+Ascent, a mobile arcade game for a mixed audience that
+includes children, teens, and adults. This policy explains the information used
+by the game and its configured service providers.</p>
+<h2 id="age-protection">Age Protection</h2>
+<p>On first launch, Cyber Tower asks for a date of birth to apply appropriate
+privacy and advertising protections. The date is immediately converted on the
+device to one of three groups: child, teen, or adult. The entered date of birth
+is discarded. Only the group and age-model version are stored on the device.</p>
+<p>Child and teen profiles receive restricted, non-personalized advertising. Child
+profiles are marked for child-directed treatment and receive G-rated ads. Teen
+profiles are marked as under the age of consent and receive ads capped at PG.
+Child and teen profiles do not initialize crash telemetry or Google Play Games
+services. Adult profiles may initialize optional crash telemetry only when the
+publisher has configured it. When no telemetry DSN is configured, the game
+sends no crash reports.</p>
+<h2 id="information-stored-on-the-device">Information Stored On The Device</h2>
+<p>Cyber Tower stores the following game state locally:</p>
+<ul>
+<li>Age group and age-model version.</li>
+<li>Coin balance, daily-reward day, and Ranked and Casual best scores.</li>
+<li>Gameplay settings, first-run hint status, cosmetics, rentals, and boosts.</li>
+<li>An optional leaderboard nickname the player types (3 to 14 letters, digits, or
+underscores).</li>
+</ul>
+<p>On first launch after updating from the earlier version of Cyber Tower, the game
+copies that version's saved progress into the same on-device storage. Nothing is
+uploaded during this step.</p>
+<p>This information is used to operate the game and restore progress. It remains
+until the app's data is cleared or the app is uninstalled. Cyber Tower does not
+store the entered date of birth, real name, email address, precise location,
+contacts, photos, or messages in its own game data.</p>
+<h2 id="online-leaderboards-adults-only">Online Leaderboards (Adults Only)</h2>
+<p>Adult profiles can appear on Cyber Tower's online leaderboards: a daily board
+for the Daily Tower and a weekly Ranked league. Child and teen profiles never
+connect to the leaderboard service.</p>
+<p>For adult profiles, the game uses <strong>Unity Gaming Services</strong> (Unity
+Authentication and Unity Leaderboards) to create an anonymous player account,
+with no email, phone number, or social login. The following is sent to Unity:
+a randomly generated player ID and session token, the leaderboard nickname (if
+the player chose one and it passes the game's name filter; otherwise Unity's
+generated name is shown), Daily Tower and Ranked scores, and the technical
+request information Unity needs to operate the service. Other players can see
+the nickname, score, rank, and league tier.</p>
+<p>Adults can turn online leaderboards off in Settings; while off, nothing is sent.
+<strong>DELETE ONLINE DATA</strong> in Settings deletes the anonymous Unity account with its
+nickname and scores. Unity's practices are described in the
+<a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>.</p>
+<h2 id="advertising">Advertising</h2>
+<p>Android and iOS offer one optional Google rewarded ad to continue a Casual run. Google may process device, app,
+ad-interaction, diagnostic, and network information to serve, limit, secure, and
+measure ads. The game configures age treatment before the advertising SDK
+initializes and uses Google's User Messaging Platform for adult consent where
+required. Every ad request asks for contextual, non-personalized ads, and the
+Android version does not request access to the device advertising ID.</p>
+<p>The iOS version does not request Apple's App Tracking Transparency permission. Neither version
+intentionally links information from the game with information from other
+companies' apps or websites for targeted advertising or advertising measurement.</p>
+<h2 id="web-content-cookies-and-tracking">Web Content, Cookies, And Tracking</h2>
+<p>The Privacy Policy control in Cyber Tower opens a native in-app policy screen.
+It does not open or embed an owned webpage, store browser cookies, execute web
+scripts, or use browser storage. The public Cyber Tower support and privacy
+pages are static GitHub Pages documents. They contain no analytics, advertising
+pixels, tag managers, third-party scripts, cookie banner, <code>localStorage</code>, or
+<code>sessionStorage</code>, and their current responses do not set cookies. Cyber Tower
+does not use those pages to track users across apps or websites.</p>
+<p>Google's practices and controls are described in the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
+<a href="https://policies.google.com/technologies/ads">Google advertising technologies information</a>.
+Advertising behavior also depends on the region, consent state, age treatment,
+and the publisher's AdMob blocking controls.</p>
+<h2 id="adult-only-optional-crash-telemetry">Adult-Only Optional Crash Telemetry</h2>
+<p>For a known adult profile, Cyber Tower may use <strong>Sentry</strong> for app version,
+device and operating-system context, error details, stack traces, and
+low-cardinality gameplay breadcrumbs needed to diagnose a crash. Cyber Tower
+disables default personally identifiable information, screenshots, and
+performance tracing. It does not add account information, dates of birth,
+advertising identifiers, or free-form user text to telemetry. The service stays
+disabled when no DSN is configured. The current version of the game does not
+include crash telemetry. Sentry's practices are described in the
+<a href="https://sentry.io/privacy/">Sentry Privacy Policy</a>.</p>
+<h2 id="sharing-and-retention">Sharing And Retention</h2>
+<p>Application code does not sell personal information. Information may be
+processed by Google, by Unity for adult leaderboard players, or, when enabled
+for an adult profile, Sentry for the service purposes described above. Their
+retention and deletion practices are governed by their policies and the
+publisher's service-console settings. Legal classifications such as sale or
+sharing can vary by jurisdiction and are disclosed in the applicable store and
+consent surfaces.</p>
+<h2 id="choices-and-deletion">Choices And Deletion</h2>
+<ul>
+<li>Adult users can reopen advertising privacy options from the main menu when
+Google's consent platform requires that option.</li>
+<li>Adult players can turn online leaderboards off, and delete their online
+leaderboard data (anonymous account, nickname, and scores), from Settings.</li>
+<li>Local Cyber Tower data can be deleted by clearing the app's storage or
+uninstalling the app. Uninstalling does not delete online leaderboard data;
+use DELETE ONLINE DATA first, or email the address below.</li>
+<li>Advertising controls are available through the user's Google account and
+device settings where supported.</li>
+<li>Privacy requests can be sent to <code>bittechs.dev@gmail.com</code> or through the
+<a href="https://bittechsdev.github.io/cyber-tower/">Cyber Tower support page</a>.</li>
+</ul>
+<h2 id="security">Security</h2>
+<p>Cyber Tower limits stored data to the game state needed for operation, keeps
+private signing credentials outside the app repository, and restricts online
+SDK initialization by age group. No mobile application or network transmission
+can be guaranteed completely secure.</p>
+<h2 id="changes">Changes</h2>
+<p>This policy may change when the game, service providers, or legal requirements
+change. The effective date above will be updated, and material changes will be
+communicated through the store listing or an in-app notice when appropriate.</p>
+<h2 id="contact">Contact</h2>
+<p>For privacy or support questions, email <code>bittechs.dev@gmail.com</code>. The hosted
+policy is available at
+<a href="https://bittechsdev.github.io/cyber-tower/privacy/">https://bittechsdev.github.io/cyber-tower/privacy/</a>.</p>
 </main>
 </body>
 </html>
